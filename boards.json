@@ -1,0 +1,76 @@
+{
+  "name": "MKEBlock Boards Registry",
+  "settings": {
+    "hideDefaultBoards": true,
+    "visibleDefaultBoards": [],
+    "allowUserCustomBoards": true,
+    "allowedUserBaseBoards": [
+      "arduinoUno",
+      "arduinoUnoR4Minima",
+      "arduinoUnoR4Wifi",
+      "arduinoEsp8266NodeMCU",
+      "arduinoEsp32S3",
+      "arduinoRaspberryPiPico",
+      "arduinoRaspberryPiPicoW",
+      "microbit",
+      "microbitV2"
+    ]
+  },
+  "overrides": {
+    "makerEduUnoPlus_arduinoUno": {
+      "name": "MakerEdu Uno Plus",
+      "description": "MakerEdu Uno Plus (ATmega328P) - MKEBlock",
+      "defaultBaudRate": "9600",
+      "deviceExtensions": ["mkl_vn"]
+    },
+    "makerEduEsp32S3Plus_arduinoEsp32S3": {
+      "name": "MakerEdu ESP32-S3 Plus",
+      "esp32S3Options": {
+        "flashSize": "16M",
+        "psram": "opi"
+      }
+    }
+  },
+  "boards": [
+    {
+      "id": "mkeEsp8266",
+      "name": "MKE ESP8266 WiFi",
+      "baseBoard": "arduinoEsp8266NodeMCU",
+      "version": "1.0.0",
+      "manufactor": "MakerEdu",
+      "description": "Board MKE ESP8266 WiFi",
+      "defaultBaudRate": "76800",
+      "programMode": ["upload"]
+    },
+    {
+      "id": "mkeUnoR4Wifi",
+      "name": "MKE Uno R4 WiFi",
+      "baseBoard": "arduinoUnoR4Wifi",
+      "version": "1.0.0",
+      "manufactor": "MakerEdu",
+      "description": "Board MKE Uno R4 WiFi",
+      "defaultBaudRate": "9600",
+      "programMode": ["upload"]
+    },
+    {
+      "id": "mkePicoW",
+      "name": "MKE Raspberry Pi Pico W",
+      "baseBoard": "arduinoRaspberryPiPicoW",
+      "version": "1.0.0",
+      "manufactor": "MakerEdu",
+      "description": "Board MKE Pico W (RP2040)",
+      "defaultBaudRate": "9600",
+      "programMode": ["upload"]
+    },
+    {
+      "id": "mkeMicrobitV2",
+      "name": "MKE micro:bit V2",
+      "baseBoard": "microbitV2",
+      "version": "1.0.0",
+      "manufactor": "MakerEdu",
+      "description": "Board MKE micro:bit V2",
+      "defaultBaudRate": "115200",
+      "programMode": ["upload"]
+    }
+  ]
+}
